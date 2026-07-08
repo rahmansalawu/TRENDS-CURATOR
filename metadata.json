@@ -1,0 +1,6 @@
+{
+  "name": "Trending Curator",
+  "description": "A live-refreshing RSS feed curator that analyzes Google Trends, summarizes topics with Gemini, and uses Google Search to provide context in a doom-scroll feed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
